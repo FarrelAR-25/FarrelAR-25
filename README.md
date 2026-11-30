@@ -50,3 +50,4 @@ Analyzed 10,000 retail transactions: cleaned inconsistent and missing data (`UNK
 ## 📫 Connect with Me
 
 - GitHub: [github.com/FarrelAR-25](https://github.com/FarrelAR-25)
+- LinkedIn: www.linkedin.com/in/farrelar
